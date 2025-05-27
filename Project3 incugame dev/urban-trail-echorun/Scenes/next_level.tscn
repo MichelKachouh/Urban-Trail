@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://b1udakkhabgrj"]
+
+[ext_resource type="Script" uid="uid://fti2u368h78f" path="res://Scripts/NextLevel.gd" id="1_1piei"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bgq2k"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1piei"]
+albedo_color = Color(1, 0.317647, 0, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_ycv7e"]
+material = SubResource("StandardMaterial3D_1piei")
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7nenk"]
+
+[node name="nextLevel" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0.0165741, -0.00732732, -0.00449276)
+shape = SubResource("SphereShape3D_bgq2k")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_ycv7e")
+skeleton = NodePath("../CollisionShape3D")
+
+[node name="Area3D" type="Area3D" parent="."]
+script = ExtResource("1_1piei")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
+shape = SubResource("SphereShape3D_7nenk")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

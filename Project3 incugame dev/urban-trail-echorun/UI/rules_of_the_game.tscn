@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://dw87uhvwvlbm4"]
+
+[ext_resource type="Script" uid="uid://8tlt831wv4cl" path="res://UI/Scripts/Backbtn.gd" id="1_qshem"]
+
+[node name="RulesOfTheGame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.39, 0.39, 0.39, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.494
+anchor_top = 0.351
+anchor_right = 0.494
+anchor_bottom = 0.351
+offset_left = -284.088
+offset_top = -73.448
+offset_right = 284.912
+offset_bottom = 73.552
+grow_horizontal = 2
+grow_vertical = 2
+text = "Welcome the the urban trial 
+-you have 3 lives and 3 levels to compelete
+-in each level there is an static npc who will kill if you hit him
+-falling from the map will cause one life less and back to you original position from the level
+-goodluck"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -15.0
+offset_right = 65.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Back"
+script = ExtResource("1_qshem")
+
+[connection signal="pressed" from="ColorRect/Button" to="ColorRect/Button" method="_on_pressed"]

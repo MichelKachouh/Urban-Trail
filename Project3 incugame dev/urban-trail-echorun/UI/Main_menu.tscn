@@ -1,0 +1,110 @@
+[gd_scene load_steps=6 format=3 uid="uid://psvtjocu8k5s"]
+
+[ext_resource type="Texture2D" uid="uid://erfv8vpqtvcc" path="res://UI/Images/WelcomePageBG.jpg" id="1_vbv8a"]
+[ext_resource type="Script" uid="uid://y1ffmas4fsl4" path="res://UI/Scripts/play.gd" id="2_nlrdh"]
+[ext_resource type="Script" uid="uid://brgjgnd5x2nsv" path="res://UI/Scripts/RulesOfTheGame.gd" id="3_3odpu"]
+[ext_resource type="Script" uid="uid://db0byqx4qjfgx" path="res://UI/Scripts/Quit.gd" id="4_ermsv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pc006"]
+font_size = 64
+outline_size = 11
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WelcomePageBg" type="Sprite2D" parent="."]
+position = Vector2(583, 321)
+scale = Vector2(0.636089, 0.601852)
+texture = ExtResource("1_vbv8a")
+
+[node name="ColorRect" type="ColorRect" parent="WelcomePageBg"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -956.637
+offset_top = -540.0
+offset_right = -956.637
+offset_bottom = -540.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.415686)
+
+[node name="Label" type="Label" parent="WelcomePageBg/ColorRect"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.208
+anchor_right = 0.5
+anchor_bottom = 0.208
+offset_left = -139.545
+offset_top = -41.8708
+offset_right = 139.455
+offset_bottom = 28.1292
+grow_horizontal = 2
+text = "Urban-Trail"
+label_settings = SubResource("LabelSettings_pc006")
+
+[node name="Play" type="Button" parent="WelcomePageBg/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -149.568
+offset_top = -43.2
+offset_right = 149.431
+offset_bottom = 33.8
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "Play"
+flat = true
+script = ExtResource("2_nlrdh")
+
+[node name="RulesOfTheGame" type="Button" parent="WelcomePageBg/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -149.568
+offset_top = 76.4308
+offset_right = 149.431
+offset_bottom = 153.431
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "Rules of the Game"
+flat = true
+script = ExtResource("3_3odpu")
+
+[node name="Quit" type="Button" parent="WelcomePageBg/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.03
+offset_top = 181.108
+offset_right = 223.97
+offset_bottom = 258.108
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "Quit
+"
+flat = true
+script = ExtResource("4_ermsv")
+
+[connection signal="pressed" from="WelcomePageBg/ColorRect/Play" to="WelcomePageBg/ColorRect/Play" method="_on_pressed"]
+[connection signal="pressed" from="WelcomePageBg/ColorRect/RulesOfTheGame" to="WelcomePageBg/ColorRect/RulesOfTheGame" method="_on_pressed"]
+[connection signal="pressed" from="WelcomePageBg/ColorRect/Quit" to="WelcomePageBg/ColorRect/Quit" method="_on_pressed"]

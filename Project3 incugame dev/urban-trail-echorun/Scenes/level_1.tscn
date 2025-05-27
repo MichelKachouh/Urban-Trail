@@ -1,0 +1,104 @@
+[gd_scene load_steps=9 format=3 uid="uid://d1vs7wcd3sek5"]
+
+[ext_resource type="PackedScene" uid="uid://clkntt5arug6a" path="res://Scenes/platform.tscn" id="1_xfk5q"]
+[ext_resource type="PackedScene" uid="uid://cvb5yjnx6fmrw" path="res://Scenes/player.tscn" id="2_7p6j4"]
+[ext_resource type="PackedScene" uid="uid://bo8udp235o6k2" path="res://Scenes/spawn_block.tscn" id="3_6444e"]
+[ext_resource type="PackedScene" uid="uid://dqydluvo2jmik" path="res://Scenes/NPC.tscn" id="4_7p6j4"]
+[ext_resource type="PackedScene" uid="uid://b1udakkhabgrj" path="res://Scenes/next_level.tscn" id="5_6444e"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_evi0p"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_lsmp6"]
+sky_material = SubResource("ProceduralSkyMaterial_evi0p")
+
+[sub_resource type="Environment" id="Environment_xrdnt"]
+background_mode = 2
+sky = SubResource("Sky_lsmp6")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="Level1" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_xrdnt")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866024, -0.433016, 0.250001, 0, 0.499998, 0.866026, -0.500003, 0.749999, -0.43301, -0.0755348, 0, -0.0771294)
+shadow_enabled = true
+
+[node name="Platform" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.6055, 0)
+
+[node name="Platform14" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00590658, 12.6148, -4.37509)
+
+[node name="Player" parent="." instance=ExtResource("2_7p6j4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0330989, 14.0962, 0.0343533)
+
+[node name="SpawnBlock" parent="." instance=ExtResource("3_6444e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0375567, 12.7168, 0.0122648)
+
+[node name="Platform2" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.96439, 12.8355, 3.67446)
+
+[node name="Platform3" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08485, 11.4399, 7.17314)
+
+[node name="Platform4" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.3627, 18.8345)
+
+[node name="Platform5" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0886116, 11.6061, 10.9466)
+
+[node name="Platform6" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.21453, 12.0573, 15.6447)
+
+[node name="Platform7" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.32454, 12.1725, 23.9588)
+
+[node name="Platform8" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.241013, 11.2542, 50.8215)
+
+[node name="Platform9" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08925, 11.4399, 30.3411)
+
+[node name="Platform15" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08485, 11.4399, 53.2853)
+
+[node name="Platform16" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.3627, 64.9466)
+
+[node name="Platform17" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0886116, 11.6061, 57.0587)
+
+[node name="Platform18" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.21453, 12.0573, 61.7568)
+
+[node name="Platform19" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.32454, 12.1725, 70.0709)
+
+[node name="Platform20" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.264578, 11.3798, 78.9513)
+
+[node name="Platform21" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08925, 11.4399, 76.4532)
+
+[node name="Platform10" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.376215, 12.0035, 41.8754)
+
+[node name="Platform11" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0842147, 11.6061, 34.1145)
+
+[node name="Platform12" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.21013, 12.0573, 38.8127)
+
+[node name="Platform13" parent="." instance=ExtResource("1_xfk5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.32015, 12.1725, 47.1268)
+
+[node name="NPC" parent="." instance=ExtResource("4_7p6j4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.557916, 12.8717, 41.9897)
+
+[node name="nextLevel" parent="." instance=ExtResource("5_6444e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.165244, 12.1822, 83.1424)

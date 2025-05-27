@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://dqydluvo2jmik"]
+
+[ext_resource type="Script" uid="uid://dqaku3t4mcfxf" path="res://Scripts/NPC.gd" id="1_tdvfm"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f60y1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oy2ll"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_cvnsp"]
+material = SubResource("StandardMaterial3D_oy2ll")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tdvfm"]
+
+[node name="NPC" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1.02, 0, 0, 0, 1.02, 0, 0, 0, 1.02, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_f60y1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CapsuleMesh_cvnsp")
+
+[node name="Area3D" type="Area3D" parent="."]
+script = ExtResource("1_tdvfm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_tdvfm")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

@@ -1,0 +1,81 @@
+[gd_scene load_steps=4 format=3 uid="uid://bute1b3r7qevf"]
+
+[ext_resource type="Script" uid="uid://y1ffmas4fsl4" path="res://UI/Scripts/play.gd" id="1_k52d1"]
+[ext_resource type="Script" uid="uid://db0byqx4qjfgx" path="res://UI/Scripts/Quit.gd" id="2_ktc4i"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_uib17"]
+font_size = 30
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
+[node name="Label" type="Label" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -62.0
+offset_bottom = -39.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "You have fallen"
+label_settings = SubResource("LabelSettings_uib17")
+horizontal_alignment = 1
+
+[node name="Play" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = 3.0
+offset_right = 148.999
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "Retry
+"
+flat = true
+script = ExtResource("1_k52d1")
+
+[node name="Quit" type="Button" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.0
+offset_top = 101.0
+offset_right = 224.0
+offset_bottom = 178.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "Quit
+"
+flat = true
+script = ExtResource("2_ktc4i")
+
+[connection signal="pressed" from="ColorRect/Play" to="ColorRect/Play" method="_on_pressed"]
+[connection signal="pressed" from="ColorRect/Quit" to="ColorRect/Quit" method="_on_pressed"]
