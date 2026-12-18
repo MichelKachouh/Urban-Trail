@@ -56,5 +56,5 @@ The game design document is `Project3 incugame dev/Urban-trail-echorun.docx`.
 ## Credits and licenses
 
 - **Code, scenes, and in-engine meshes:** MIT, see [LICENSE](LICENSE). Platforms and characters use Godot's built-in primitive meshes.
-- **Menu background (`UI/Images/WelcomePageBG.jpg`):** third-party illustration. Its artist and license are not recorded in this repo, and it is **not** covered by the MIT license. Please replace it with your own art or add the source and license before reuse.
+- **Menu background (`UI/Images/WelcomePageBG.jpg`):** original night-skyline art generated for this project, covered by the MIT license.
 - **Engine:** [Godot Engine](https://godotengine.org/), MIT.
