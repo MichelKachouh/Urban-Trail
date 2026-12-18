@@ -1,0 +1,25 @@
+# Godot 4 editor cache and generated data (regenerated on first open)
+.godot/
+*.translation
+
+# Exported builds
+/build/
+/export/
+export_builds/
+*.exe
+*.pck
+*.dmg
+*.app
+*.apk
+*.aab
+*.x86_64
+*.arm64
+*.zip
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak
