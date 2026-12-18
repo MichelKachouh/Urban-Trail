@@ -40,5 +40,5 @@ func die():
 		EventBus.live=3
 		get_tree().change_scene_to_file.bind("res://UI/GameOver.tscn").call_deferred()
 func UpdateUI():
-	$CanvasLayer/Control/Label.text="Lives"+str(EventBus.live)
+	$CanvasLayer/Control/Label.text="Lives: "+str(EventBus.live)
 	
