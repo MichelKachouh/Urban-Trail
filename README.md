@@ -2,9 +2,7 @@
 
 A 3D third-person parkour platformer built in **Godot 4** with **GDScript**: jump across floating platforms, dodge static NPCs, and clear three modular levels with a lives system and game-over flow.
 
-![Screenshot placeholder](docs/screenshot-placeholder.txt)
-
-> Screenshot or GIF coming soon. Run the project once in Godot to capture one.
+![Urban Trail menu art: a night city skyline](Project3%20incugame%20dev/urban-trail-echorun/UI/Images/WelcomePageBG.jpg)
 
 ## Features
 
